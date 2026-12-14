@@ -1,0 +1,7 @@
+.env
+.venv/
+chroma_db/
+__pycache__/
+.DS_Store
+# The PDF is marked "Do Not Distribute", so it is not pushed (Drive link in README)
+*.pdf

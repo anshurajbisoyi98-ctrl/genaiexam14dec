@@ -1,0 +1,76 @@
+[
+  {
+    "id": "Q1",
+    "question": "According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?",
+    "expected": "Swamin, Amatya, Janapada, Durga, Kosha, Danda or Bala, Mitra",
+    "answer": "1. Swamin (The Sovereign Ruler or King), 2. Amatya (The Council of Ministers and High Officials), 3. Janapada (The Territory and its Settled Population), 4. Durga (The Fortified Capital and Defensive Strongholds), 5. Kosha (The Royal Treasury and Financial Reserves), 6. Danda or Bala (The Standing Army and Coercive Authority), 7. Mitra (The Steadfast Foreign Ally)",
+    "sources": [
+      "page 8 (p08_c01)"
+    ],
+    "result": "PASS"
+  },
+  {
+    "id": "Q2",
+    "question": "In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?",
+    "expected": "[not found]",
+    "answer": "[not found]",
+    "sources": [],
+    "result": "PASS"
+  },
+  {
+    "id": "Q3",
+    "question": "How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?",
+    "expected": "Three: Nisrishtarthah, Parimitarthah, Shasanaharah",
+    "answer": "Envoys (Dutas) are classified into exactly three distinct categories: 1. Nisrishtarthah (A Plenipotentiary Ambassador), 2. Parimitarthah (An Envoy Extraordinary), 3. Shasanaharah (A Royal Messenger or Bearer of Dispatches).",
+    "sources": [
+      "page 19 (p19_c01)"
+    ],
+    "result": "PASS"
+  },
+  {
+    "id": "Q4",
+    "question": "What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?",
+    "expected": "A tortoise (kurma) drawing its head and limbs inside its shell",
+    "answer": "Chapter 2 compares the sage of steady wisdom, who completely withdraws their senses from external sense objects, to a tortoise (kurma) drawing its head and limbs entirely inside its protective shell.",
+    "sources": [
+      "page 36 (p36_c01)"
+    ],
+    "result": "PASS"
+  },
+  {
+    "id": "Q5",
+    "question": "Which political coalition won the 2024 Indian General Election?",
+    "expected": "[not found]",
+    "answer": "[not found]",
+    "sources": [],
+    "result": "PASS"
+  },
+  {
+    "id": "E1",
+    "question": "Which limb of the state is the treasury?",
+    "expected": "Kosha",
+    "answer": "Kosha (The Royal Treasury and Financial Reserves)",
+    "sources": [
+      "page 8 (p08_c01)"
+    ],
+    "result": "PASS"
+  },
+  {
+    "id": "E2",
+    "question": "Who may deliver only written decrees?",
+    "expected": "Shasanaharah",
+    "answer": "Shasanaharah: A Royal Messenger or Bearer of Dispatches authorized only to deliver written decrees.",
+    "sources": [
+      "page 19 (p19_c01)"
+    ],
+    "result": "PASS"
+  },
+  {
+    "id": "E3",
+    "question": "What is the capital of France?",
+    "expected": "[not found]",
+    "answer": "[not found]",
+    "sources": [],
+    "result": "PASS"
+  }
+]

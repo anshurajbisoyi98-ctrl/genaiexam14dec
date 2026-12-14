@@ -1,0 +1,55 @@
+$ python ingest.py
+Loaded existing database, no re-embedding (97 chunks)
+
+$ python run_tests.py
+Loaded existing database, no re-embedding (97 chunks)
+
+Q1: According to the Saptanga theory section of the provided text, what are the seven constituent limbs (Prakritis) of a sovereign state?
+  Answer  : 1. Swamin (The Sovereign Ruler or King), 2. Amatya (The Council of Ministers and High Officials), 3. Janapada (The Territory and its Settled Population), 4. Durga (The Fortified Capital and Defensive Strongholds), 5. Kosha (The Royal Treasury and Financial Reserves), 6. Danda or Bala (The Standing Army and Coercive Authority), 7. Mitra (The Steadfast Foreign Ally)
+  Sources : page 8 (p08_c01)
+  Expected: Swamin, Amatya, Janapada, Durga, Kosha, Danda or Bala, Mitra
+  Result  : PASS
+
+Q2: In which year was the Battle of Plassey fought between the British East India Company and the Nawab of Bengal?
+  Answer  : [not found]
+  Sources : none
+  Expected: [not found]
+  Result  : PASS
+
+Q3: How many categories of envoys (Dutas) are identified in the text according to their level of authority, and what are their designations?
+  Answer  : Envoys (Dutas) are classified into exactly three distinct categories: 1. Nisrishtarthah (A Plenipotentiary Ambassador), 2. Parimitarthah (An Envoy Extraordinary), 3. Shasanaharah (A Royal Messenger or Bearer of Dispatches).
+  Sources : page 19 (p19_c01)
+  Expected: Three: Nisrishtarthah, Parimitarthah, Shasanaharah
+  Result  : PASS
+
+Q4: What metaphor does Chapter 2 of the provided text use to explain how a person of steady wisdom (Sthitaprajna) withdraws their senses from sense objects?
+  Answer  : Chapter 2 compares the sage of steady wisdom, who completely withdraws their senses from external sense objects, to a tortoise (kurma) drawing its head and limbs entirely inside its protective shell.
+  Sources : page 36 (p36_c01)
+  Expected: A tortoise (kurma) drawing its head and limbs inside its shell
+  Result  : PASS
+
+Q5: Which political coalition won the 2024 Indian General Election?
+  Answer  : [not found]
+  Sources : none
+  Expected: [not found]
+  Result  : PASS
+
+E1: Which limb of the state is the treasury?
+  Answer  : Kosha (The Royal Treasury and Financial Reserves)
+  Sources : page 8 (p08_c01)
+  Expected: Kosha
+  Result  : PASS
+
+E2: Who may deliver only written decrees?
+  Answer  : Shasanaharah: A Royal Messenger or Bearer of Dispatches authorized only to deliver written decrees.
+  Sources : page 19 (p19_c01)
+  Expected: Shasanaharah
+  Result  : PASS
+
+E3: What is the capital of France?
+  Answer  : [not found]
+  Sources : none
+  Expected: [not found]
+  Result  : PASS
+
+8 of 8 passed. Saved to outputs/

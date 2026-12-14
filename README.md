@@ -79,6 +79,12 @@ python run_tests.py   # runs all the questions and saves outputs/
 python main.py        # ask your own questions
 ```
 
+4. To use the web page instead of the terminal, run this and open http://localhost:8000:
+
+```bash
+uvicorn server:app
+```
+
 ## Assessment questions: expected and actual answers
 
 These are copied from `outputs/results.md`, which `run_tests.py` writes. E1 to E3 are extra questions to show that nothing is hardcoded.
@@ -100,6 +106,22 @@ These are copied from `outputs/results.md`, which `run_tests.py` writes. E1 to E
 
 The same output as text: [outputs/terminal_output.txt](outputs/terminal_output.txt).
 
+## Web UI
+
+`server.py` is a small FastAPI server that calls the same `answer()` function as the terminal. The 50 pages are shown as a 3D palm-leaf book made with Three.js. The searched pages rise in dark blue. The page with the answer comes out of the book and opens next to the answer, so the source can be checked. Click any leaf to read that page. If the browser cannot show 3D, a flat version is used.
+
+**Home page**
+
+![Home page with the 3D palm-leaf book](outputs/ui_home.png)
+
+**Answer with its source page**
+
+![The seven limbs of the state, with page 8 open as the source](outputs/ui_answer.png)
+
+**Question that is not in the PDF**
+
+![The result is [not found]](outputs/ui_not_found.png)
+
 ## Files
 
 | File | Job |
@@ -109,4 +131,6 @@ The same output as text: [outputs/terminal_output.txt](outputs/terminal_output.t
 | `rag.py` | Retrieval and `answer()` |
 | `run_tests.py` | Runs the questions and saves the outputs |
 | `main.py` | Chat in the terminal |
-| `outputs/` | Results and screenshot |
+| `server.py` | Web server for the UI |
+| `static/` | The web page, `scene.js` draws the 3D book |
+| `outputs/` | Results and screenshots |

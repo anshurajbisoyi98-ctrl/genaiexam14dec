@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6bd27">
+  <title>Classical Philosophy & Statecraft Text Explorer</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="band">
+    <div class="wrap">
+      <h1>Classical Philosophy &amp; Statecraft Text Explorer</h1>
+
+      <form id="form" class="ask">
+        <label for="question">Ask the Arthashastra and Gita compendium</label>
+        <div class="ask-row">
+          <textarea id="question" rows="1" maxlength="500" required autofocus
+            placeholder="Type your question"></textarea>
+          <button id="submit" type="submit">Ask</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="stage" class="stage">
+      <div class="wrap">
+        <div id="leaves" class="leaves" role="toolbar" aria-label="The 50 pages. Use the arrow keys to move, Enter to read."></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="scale" aria-hidden="true"></div>
+    <p id="status" class="status" role="status">Every answer comes from these 50 pages. Choose a leaf to read it.</p>
+  </div>
+
+  <main class="wrap main">
+    <section class="left">
+      <article id="result" class="result" aria-live="polite" hidden></article>
+
+      <div class="try">
+        <h2>Questions to try</h2>
+        <ul id="examples"></ul>
+      </div>
+    </section>
+
+    <section id="reader" class="reader" aria-labelledby="reader-title" hidden>
+      <div class="reader-bar">
+        <h2 id="reader-title"></h2>
+        <div class="reader-nav">
+          <button id="previous" type="button" aria-label="Previous page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button id="next" type="button" aria-label="Next page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="page-text" class="page-text"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
